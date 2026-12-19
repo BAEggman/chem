@@ -188,6 +188,7 @@ footer .reset{background:none;border:0;color:var(--hh-faint);text-decoration:und
 .tabs{display:flex;gap:6px;margin:10px 0 4px}
 .tabs button{flex:1;background:var(--hh-card);border:1px solid var(--hh-line);color:var(--hh-dim);
   border-radius:11px;padding:9px 8px;font:600 13.5px var(--hh-sans);cursor:pointer;box-shadow:var(--hh-shadow)}
+.tabs a.tl{flex:1;background:var(--hh-card);border:1px solid var(--hh-line);color:var(--hh-dim);border-radius:11px;padding:9px 8px;font:600 13.5px var(--hh-sans);box-shadow:var(--hh-shadow);text-decoration:none;text-align:center}
 .tabs button.on{background:var(--hh-ink);color:var(--hh-card);border-color:var(--hh-ink)}
 /* ===== 스케치 ===== */
 .skgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
@@ -298,13 +299,14 @@ footer .reset{background:none;border:0;color:var(--hh-faint);text-decoration:und
   <header>
     <h1><span class="u">일반화학</span>통합 학습 허브</h1>
     <!-- 부제: 목표 시험/날짜는 자유롭게 수정하세요 -->
-    <p class="tagline">편입 일반화학 · 카드 2643장(20단원) + 시각암기 스케치 36장 · 판정·계산 절차 카드 14종 + 산·염기 지도 · 유형 고르기 31문항 · 완전 오프라인 단일 파일</p>
+    <p class="tagline">편입 일반화학 · 카드 2643장(20단원) + 시각암기 스케치 36장 · 판정·계산 절차 카드 14종 + 산·염기 지도 · 유형 고르기 31문항 · 새 Sketchy 44장(대본 포함) · 완전 오프라인 단일 파일</p>
   </header>
 
   <div class="tabs" id="tabs">
     <button data-tab="card" class="on">카드 2643장</button>
     <button data-tab="sketch">스케치 36장</button>
     <button data-tab="proc">절차·계산</button>
+    <a class="tl" href="sketchy/">새 스케치 44장·대본</a>
   </div>
 
   <div id="cardview">
